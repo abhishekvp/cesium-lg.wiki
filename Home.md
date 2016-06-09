@@ -1,7 +1,7 @@
 
 ## Cesium for Liquid Galaxy Wiki
 
-### Running the Application:
+### Deploy the Application:
 
 * Clone or download this repository
 * cd into the directory of this repository
