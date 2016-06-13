@@ -15,7 +15,7 @@
 [Master-Client.html](https://github.com/abhishekvp/cesium-lg/blob/master/Apps/Master-Client.html#L23) and [Slave-Clone.html](https://github.com/abhishekvp/cesium-lg/blob/master/Apps/Slave-Clone.html#L25).
 * Run the server: `node server.js` or `node server.js --port XXXX`
 * On the Master system, open http://SERVER-IP:8081/Apps/Master-Client.html
-* On the Slave system, open http://SERVER-IP:8081/Apps/Slave-Clint1.html?yaw=45
+* On the Slave system, open http://SERVER-IP:8081/Apps/Slave-Client1.html?yaw=45
 * Move the camera using the mouse on the Master display and the Slave will follow suit.
 
 ###Note
